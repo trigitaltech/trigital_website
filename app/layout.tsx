@@ -3,6 +3,7 @@ import { Inter, Outfit } from "next/font/google";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import ScrollEffects from "../components/ScrollEffects";
+import { SiteJsonLd } from "../components/JsonLd";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -33,10 +34,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${outfit.variable} ${inter.variable}`}>
       <body>
+        <a href="#main-content" className="skip-link">Skip to main content</a>
         <Header />
-        <main>{children}</main>
+        <main id="main-content" role="main">{children}</main>
         <Footer />
         <ScrollEffects />
+        <SiteJsonLd />
       </body>
     </html>
   );

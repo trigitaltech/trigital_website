@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "../../components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Data Migration & Business Intelligence Services | Trigital Technologies",
+  title: "Move Every Record Safely: Data Migration & BI | Trigital",
   description:
-    "Zero-loss data migration and decision-grade business intelligence: Trigital moves you off legacy systems and turns clean data into dashboards every team actually uses.",
+    "Zero-loss data migration and decision-grade BI: move off legacy systems and turn clean data into dashboards every team uses.",
   alternates: { canonical: "/data-bi" },
   openGraph: {
-    title: "Data Migration & Business Intelligence Services | Trigital Technologies",
+    title: "Move Every Record Safely: Data Migration & BI | Trigital",
     description: "Zero-loss data migration and decision-grade business intelligence: off legacy systems, into dashboards every team actually uses.",
     url: "/data-bi",
   },
@@ -18,6 +19,7 @@ const barStyle = (w: string) => ({ "--w": w }) as React.CSSProperties;
 export default function DataBiPage() {
   return (
     <>
+      <JsonLd path="/data-bi" name="Data Migration & Business Intelligence" description="Zero-loss data migration and decision-grade BI: move off legacy systems and turn clean data into dashboards every team uses." />
       <section className="page-hero" aria-labelledby="ph-heading">
         <div className="hero-glow" aria-hidden="true"></div>
         <div className="container page-hero-inner">

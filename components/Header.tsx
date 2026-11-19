@@ -28,7 +28,7 @@ export default function Header() {
   const closeNav = () => setIsOpen(false);
 
   return (
-    <header className={`site-header${isScrolled ? " scrolled" : ""}`}>
+    <header role="banner" className={`site-header${isScrolled ? " scrolled" : ""}`}>
       <div className="container header-inner">
         <a href="/" className="brand" aria-label="Trigital Technologies home">
           <img src="/assets/logo-lockup.png" alt="Trigital Technologies" className="brand-logo" width={180} height={46} />

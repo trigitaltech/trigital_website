@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "../../components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Services — AI, Platform, Data & Custom Engineering | Trigital Technologies",
+  title: "Services: AI, Platform, Data & Custom | Trigital",
   description:
-    "Trigital's service portfolio: AI & agentic engineering, business apps on the Nipige Platform, data migration & BI, custom development, integration and managed support.",
+    "AI & agentic engineering, Nipige business apps, data migration & BI, custom development, integration and managed support from Trigital.",
   alternates: { canonical: "/services" },
   openGraph: {
-    title: "Services — AI, Platform, Data & Custom Engineering | Trigital Technologies",
+    title: "Services: AI, Platform, Data & Custom | Trigital",
     description: "AI & agentic engineering, business apps on the Nipige Platform, data migration & BI, custom development, integration and managed support.",
     url: "/services",
   },
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   return (
     <>
+      <JsonLd path="/services" name="Services" description="AI & agentic engineering, Nipige business apps, data migration & BI, custom development, integration and managed support." type="CollectionPage" />
       <section className="page-hero" aria-labelledby="ph-heading">
         <div className="hero-glow" aria-hidden="true"></div>
         <div className="container page-hero-inner">

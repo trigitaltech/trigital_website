@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ContactForm from "../../components/ContactForm";
+import JsonLd, { type Faq } from "../../components/JsonLd";
 
 export const metadata: Metadata = {
   title: "Contact — Book a Demo | Trigital Technologies",
@@ -14,9 +15,43 @@ export const metadata: Metadata = {
   },
 };
 
+const FAQS: Faq[] = [
+  {
+    question: "How quickly will Trigital reply to my message?",
+    answer: "We reply within one business day. A consultant reads your note and responds with questions worth answering, rather than a generic sales sequence.",
+  },
+  {
+    question: "What is the free working blueprint?",
+    answer: "Where your idea fits, we build a clickable, running slice of it on the Nipige Platform within days and before any contract, so the first thing you evaluate is our output instead of a slide deck.",
+  },
+  {
+    question: "What happens in the 30-minute working session?",
+    answer: "We map your use case together and tell you honestly which practice fits: business apps on Nipige, AI and agentic engineering, data migration and BI, or custom development. If none fit, we say so.",
+  },
+  {
+    question: "Which kinds of projects can I contact you about?",
+    answer: "Commerce storefronts and partner portals, workflow and approval apps, production AI agents, legacy data migration, business intelligence dashboards and custom software development.",
+  },
+  {
+    question: "Where is Trigital Technologies based?",
+    answer: "We are based in Hyderabad, India, and we serve enterprises everywhere. You can write to us at hello@trigitaltech.com.",
+  },
+  {
+    question: "Does the contact form store my details?",
+    answer: "No. This is a static site, so submitting the form opens your email client with the message addressed to hello@trigitaltech.com. Nothing is stored on the website itself.",
+  },
+];
+
 export default function ContactPage() {
   return (
     <>
+      <JsonLd
+        path="/contact"
+        type="ContactPage"
+        name="Contact — Book a Demo"
+        description="Book a demo, request a free working blueprint, or talk to Trigital's consulting team."
+        faqs={FAQS}
+      />
       <section className="page-hero" aria-labelledby="ph-heading">
         <div className="hero-glow" aria-hidden="true"></div>
         <div className="container page-hero-inner">
@@ -41,6 +76,24 @@ export default function ContactPage() {
             </ul>
           </div>
           <ContactForm />
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="faq-heading">
+        <div className="container">
+          <div className="section-head reveal">
+            <p className="eyebrow"><span className="dot"></span>FAQ</p>
+            <h2 id="faq-heading">Questions <span className="grad-text">before you write</span></h2>
+            <p className="section-sub">Straight answers about how we respond, what a first conversation looks like, and what you can expect from Trigital before any contract is signed.</p>
+          </div>
+          <div className="model-grid">
+            {FAQS.map((faq) => (
+              <article key={faq.question} className="model-card reveal">
+                <h3>{faq.question}</h3>
+                <p>{faq.answer}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
     </>

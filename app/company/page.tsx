@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "../../components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Company — About Trigital Technologies",
+  title: "Built in Hyderabad, Measured by What Ships | Trigital",
   description:
     "Trigital Technologies, Hyderabad: the team behind the Nipige Platform and AI agentic services. Our story, how we work, and the commitments we put in writing.",
   alternates: { canonical: "/company" },
   openGraph: {
-    title: "Company — About Trigital Technologies",
+    title: "Built in Hyderabad, Measured by What Ships | Trigital",
     description: "The team behind the Nipige Platform and AI agentic services. Our story, how we work, and the commitments we put in writing.",
     url: "/company",
   },
@@ -19,6 +20,7 @@ const inkText = { color: "var(--ink)" } as React.CSSProperties;
 export default function CompanyPage() {
   return (
     <>
+      <JsonLd path="/company" name="Company" description="Trigital Technologies, Hyderabad: the team behind the Nipige Platform and AI agentic services." type="AboutPage" />
       <section className="page-hero" aria-labelledby="ph-heading">
         <div className="hero-glow" aria-hidden="true"></div>
         <div className="container page-hero-inner">

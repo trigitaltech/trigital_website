@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "../components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Trigital Technologies — AI Agentic Services & the Nipige Business App Platform",
+  title: "Trigital: Build Without Limits, Launch Without Code",
   description:
-    "Trigital Technologies builds AI agents, business apps on the Nipige Platform, data migration & BI solutions, and custom software for enterprises. Build Without Limits. Launch Without Code.",
+    "AI agents, business apps on the Nipige Platform, data migration & BI and custom software for enterprises. Build Without Limits. Launch Without Code.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Trigital Technologies — AI Agentic Services & the Nipige Platform",
+    title: "Trigital: Build Without Limits, Launch Without Code",
     description: "Launch enterprise products faster — with AI agents and workflows your teams fully control.",
     url: "/",
   },
@@ -18,6 +19,7 @@ const barStyle = (w: string) => ({ "--w": w }) as React.CSSProperties;
 export default function HomePage() {
   return (
     <>
+      <JsonLd path="/" name="Trigital: Build Without Limits, Launch Without Code" description="AI agents, business apps on the Nipige Platform, data migration & BI and custom software for enterprises." />
       {/* HERO */}
       <section className="hero" aria-labelledby="hero-heading">
         <div className="hero-glow" aria-hidden="true"></div>

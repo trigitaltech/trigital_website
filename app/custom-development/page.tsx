@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "../../components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Custom Software Development — See How We Work | Trigital Technologies",
+  title: "Custom Software Development | Trigital Technologies",
   description:
-    "Custom development at Trigital: an evidence-first approach — free working blueprint, weekly demos, your repos from day one, outcome-scoped contracts. Check our work before you commit.",
+    "Evidence-first custom development: a free working blueprint, weekly demos, your repos from day one and outcome-scoped contracts.",
   alternates: { canonical: "/custom-development" },
   openGraph: {
-    title: "Custom Software Development — See How We Work | Trigital Technologies",
+    title: "Custom Software Development | Trigital Technologies",
     description: "Evidence-first custom development: free working blueprint, weekly demos, your repos from day one, outcome-scoped contracts.",
     url: "/custom-development",
   },
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
 export default function CustomDevelopmentPage() {
   return (
     <>
+      <JsonLd path="/custom-development" name="Custom Software Development" description="Evidence-first custom development: a free working blueprint, weekly demos, your repos from day one and outcome-scoped contracts." />
       <section className="page-hero" aria-labelledby="ph-heading">
         <div className="hero-glow" aria-hidden="true"></div>
         <div className="container page-hero-inner">

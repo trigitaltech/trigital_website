@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "../../components/JsonLd";
 
 export const metadata: Metadata = {
   title: "AI & Agentic Engineering Services | Trigital Technologies",
   description:
-    "Trigital builds production AI agents for enterprises: workflow automation, RAG on enterprise data, AI copilots and human-in-the-loop governance — measured by business outcomes.",
+    "Production AI agents for enterprises: workflow automation, RAG on your data, AI copilots and human-in-the-loop governance, measured by outcomes.",
   alternates: { canonical: "/ai-agents" },
   openGraph: {
     title: "AI & Agentic Engineering Services | Trigital Technologies",
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
 export default function AiAgentsPage() {
   return (
     <>
+      <JsonLd path="/ai-agents" name="AI & Agentic Engineering Services" description="Production AI agents for enterprises: workflow automation, RAG on your data, AI copilots and human-in-the-loop governance." />
       <section className="page-hero" aria-labelledby="ph-heading">
         <div className="hero-glow" aria-hidden="true"></div>
         <div className="container page-hero-inner">

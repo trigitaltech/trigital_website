@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "../../components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Nipige Platform — Business Apps for Commerce & Every Business Front | Trigital",
+  title: "Nipige Platform: Business Apps for Commerce | Trigital",
   description:
-    "Nipige is Trigital's business-app platform: launch commerce storefronts, portals, workflows and any business front in weeks — governed, agent-native and zero-code.",
+    "Nipige is Trigital's business-app platform: launch storefronts, portals and workflows in weeks, governed, agent-native and zero-code.",
   alternates: { canonical: "/platform" },
   openGraph: {
-    title: "Nipige Platform — Business Apps for Commerce & Every Business Front | Trigital",
+    title: "Nipige Platform: Business Apps for Commerce | Trigital",
     description: "Launch commerce storefronts, portals, workflows and any business front in weeks — governed, agent-native and zero-code.",
     url: "/platform",
   },
@@ -18,6 +19,7 @@ const barStyle = (w: string) => ({ "--w": w }) as React.CSSProperties;
 export default function PlatformPage() {
   return (
     <>
+      <JsonLd path="/platform" name="Nipige Platform" description="Nipige is Trigital's business-app platform: launch storefronts, portals and workflows in weeks." />
       <section className="page-hero" aria-labelledby="ph-heading">
         <div className="hero-glow" aria-hidden="true"></div>
         <div className="container page-hero-inner">

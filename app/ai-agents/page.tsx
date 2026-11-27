@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "../../components/JsonLd";
+import ArchitectTrigger from "../../components/ArchitectTrigger";
 
 export const metadata: Metadata = {
-  title: "AI & Agentic Engineering Services | Trigital Technologies",
+  title: "Agentic AI Solutions — Autonomous Workflow Agents | Trigital",
   description:
-    "Production AI agents for enterprises: workflow automation, RAG on your data, AI copilots and human-in-the-loop governance, measured by outcomes.",
+    "Trigital Agentic Solutions: autonomous AI agents that reason, decide and execute across Salesforce, SAP, HubSpot and Slack — governed, measurable, live in weeks.",
   alternates: { canonical: "/ai-agents" },
   openGraph: {
     title: "AI & Agentic Engineering Services | Trigital Technologies",
@@ -21,13 +22,13 @@ export default function AiAgentsPage() {
       <section className="page-hero" aria-labelledby="ph-heading">
         <div className="hero-glow" aria-hidden="true"></div>
         <div className="container page-hero-inner">
-          <p className="breadcrumbs reveal"><Link href="/">Home</Link><span>/</span><Link href="/services">Services</Link><span>/</span>AI &amp; Agentic Engineering</p>
-          <p className="eyebrow reveal"><span className="dot"></span>AI &amp; Agentic Engineering</p>
+          <p className="breadcrumbs reveal"><Link href="/">Home</Link><span>/</span><Link href="/services">Services</Link><span>/</span>Agentic AI Solutions</p>
+          <p className="eyebrow reveal"><span className="dot"></span>Trigital Agentic Solutions</p>
           <h1 id="ph-heading" className="reveal">AI agents that do real work —<br /><span className="grad-text">not just chat about it.</span></h1>
           <p className="lead reveal">Most enterprise AI stalls at the pilot. Ours ships: agents that quote, triage, reconcile, chase and report inside your actual systems — with the guardrails, audit trails and human controls that let compliance say yes.</p>
           <div className="hero-actions reveal">
-            <Link href="/contact" className="btn btn-primary btn-lg">Book an AI Assessment</Link>
-            <a href="#usecases" className="btn btn-ghost btn-lg">See what agents ship</a>
+            <ArchitectTrigger>Map my automation — 2 min</ArchitectTrigger>
+            <Link href="/contact" className="btn btn-ghost btn-lg">Book an AI Assessment</Link>
           </div>
         </div>
       </section>
@@ -83,6 +84,75 @@ export default function AiAgentsPage() {
         </div>
       </section>
 
+      {/* RULES VS AGENTS */}
+      <section className="section section-tint" aria-labelledby="vs-heading">
+        <div className="container">
+          <div className="section-head reveal">
+            <p className="eyebrow"><span className="dot"></span>Traditional vs Agentic</p>
+            <h2 id="vs-heading">Why RPA stalls where <span className="grad-text">agents keep going</span></h2>
+          </div>
+          <div className="compare-grid">
+            <article className="compare-card old reveal">
+              <span className="compare-kicker">Traditional automation</span>
+              <h3>Rigid rules</h3>
+              <ul>
+                <li><strong>Scripted paths</strong> — every branch hand-coded in advance.</li>
+                <li><strong>Brittle</strong> — a changed screen or document layout breaks the bot.</li>
+                <li><strong>Exceptions go back to people</strong> — often the majority of real-world cases.</li>
+                <li><strong>Siloed</strong> — automates one app; handoffs stay manual.</li>
+              </ul>
+            </article>
+            <article className="compare-card new reveal">
+              <span className="compare-kicker">Trigital Agentic AI</span>
+              <h3>Autonomous reasoning</h3>
+              <ul>
+                <li><strong>Goal-driven</strong> — given an outcome and guardrails, not a script.</li>
+                <li><strong>Adaptive</strong> — understands new formats and phrasing without re-coding.</li>
+                <li><strong>Decides within policy</strong> — resolves exceptions and explains its reasoning.</li>
+                <li><strong>Cross-platform</strong> — executes across CRM, ERP, helpdesk and chat in one flow.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      {/* POPULAR FIRST AGENTS */}
+      <section className="section" aria-labelledby="first-heading">
+        <div className="container">
+          <div className="section-head reveal">
+            <p className="eyebrow"><span className="dot"></span>Popular First Agents</p>
+            <h2 id="first-heading">Pick a bottleneck. <span className="grad-text">See its 3-step agent.</span></h2>
+            <p className="section-sub">Click any workflow and our Solutions Architect will map it to your stack and estimate the ROI.</p>
+          </div>
+          <div className="model-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))" }}>
+            <article className="model-card reveal">
+              <span className="model-tag">Finance</span>
+              <h3>Invoice &amp; AP reconciliation</h3>
+              <p>Reads invoices in any format, matches POs and receipts in SAP or Oracle, posts the clean ones and escalates variances.</p>
+              <ArchitectTrigger className="btn btn-outline" message="Invoice reconciliation">Map this workflow</ArchitectTrigger>
+            </article>
+            <article className="model-card reveal">
+              <span className="model-tag">Sales</span>
+              <h3>Lead qualification</h3>
+              <p>Enriches and scores every inbound lead in Salesforce or HubSpot, books meetings for hot ones and nurtures the rest.</p>
+              <ArchitectTrigger className="btn btn-outline" message="Lead qualification and CRM updates">Map this workflow</ArchitectTrigger>
+            </article>
+            <article className="model-card reveal">
+              <span className="model-tag">Support</span>
+              <h3>Ticket triage &amp; resolution</h3>
+              <p>Understands each ticket, resolves routine requests end-to-end and hands complex ones to the right team with a summary.</p>
+              <ArchitectTrigger className="btn btn-outline" message="Support ticket triage">Map this workflow</ArchitectTrigger>
+            </article>
+            <article className="model-card reveal">
+              <span className="model-tag">Operations</span>
+              <h3>Order processing</h3>
+              <p>Turns orders from emails, PDFs and WhatsApp into validated sales orders in your ERP, and confirms with the customer.</p>
+              <ArchitectTrigger className="btn btn-outline" message="Order processing from emails into our ERP">Map this workflow</ArchitectTrigger>
+            </article>
+          </div>
+        </div>
+      </section>
+
       {/* HOW AGENTS RUN */}
       <section className="section section-dark" aria-labelledby="run-heading">
         <div className="container">
@@ -124,6 +194,7 @@ export default function AiAgentsPage() {
           <div className="tag-row reveal" style={{ justifyContent: "center" }}>
             <span>OpenAI &amp; Anthropic models</span><span>Open-source LLMs</span><span>LangChain / LlamaIndex</span>
             <span>Vector search</span><span>Azure / AWS / GCP AI</span><span>MCP &amp; tool-calling</span><span>Evaluation harnesses</span>
+            <span>Salesforce</span><span>HubSpot</span><span>SAP</span><span>Slack &amp; Teams</span><span>Zendesk &amp; ServiceNow</span>
           </div>
         </div>
       </section>
@@ -136,7 +207,7 @@ export default function AiAgentsPage() {
               <h2>One workflow. One agent. Two weeks. Free to see.</h2>
               <p>Bring your most repetitive process — we&apos;ll show you an agent running it in shadow mode.</p>
             </div>
-            <Link href="/contact" className="btn btn-primary btn-lg">Book an AI Assessment</Link>
+            <ArchitectTrigger>Map my automation</ArchitectTrigger>
           </article>
         </div>
       </section>

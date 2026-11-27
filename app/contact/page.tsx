@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ContactForm from "../../components/ContactForm";
+import ArchitectTrigger from "../../components/ArchitectTrigger";
 import JsonLd, { type Faq } from "../../components/JsonLd";
 
 export const metadata: Metadata = {
   title: "Contact — Book a Demo | Trigital Technologies",
   description:
-    "Book a demo, request a free working blueprint, or talk to Trigital's consulting team. Hyderabad, India — serving enterprises everywhere.",
+    "Book a custom architecture demo, map your automation with our AI Solutions Architect, or talk to Trigital. Offices in Hyderabad, India and Texas, USA.",
   alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contact — Book a Demo | Trigital Technologies",
@@ -34,11 +35,15 @@ const FAQS: Faq[] = [
   },
   {
     question: "Where is Trigital Technologies based?",
-    answer: "We are based in Hyderabad, India, and we serve enterprises everywhere. You can write to us at hello@trigitaltech.com.",
+    answer: "Our headquarters is in Hyderabad Knowledge City, India, with a US office in Georgetown, Texas. We serve enterprises across India, Africa and the Americas. Write to info@trigitaltech.com or call +91 70138 70575.",
+  },
+  {
+    question: "What is the Trigital Solutions Architect?",
+    answer: "It is an AI agent on this site that asks about your industry, software stack and most repetitive task, then proposes a 3-step autonomous agent workflow with an ROI estimate and drafts a demo request for our engineering team.",
   },
   {
     question: "Does the contact form store my details?",
-    answer: "No. This is a static site, so submitting the form opens your email client with the message addressed to hello@trigitaltech.com. Nothing is stored on the website itself.",
+    answer: "No. This is a static site, so submitting the form opens your email client with the message addressed to info@trigitaltech.com. Nothing is stored on the website itself.",
   },
 ];
 
@@ -58,7 +63,11 @@ export default function ContactPage() {
           <p className="breadcrumbs reveal"><Link href="/">Home</Link><span>/</span>Contact</p>
           <p className="eyebrow reveal"><span className="dot"></span>Contact</p>
           <h1 id="ph-heading" className="reveal">Start with a demo.<br /><span className="grad-text">Or start with your idea.</span></h1>
-          <p className="lead reveal">Tell us what you&apos;re trying to ship. We&apos;ll respond within one business day — usually with a suggestion for a free working blueprint of your use case.</p>
+          <p className="lead reveal">Tell us what you&apos;re trying to automate or ship. We&apos;ll respond within one business day — or get an instant agent design from our AI Solutions Architect right now.</p>
+          <div className="hero-actions reveal">
+            <ArchitectTrigger>Map my automation — 2 min</ArchitectTrigger>
+            <a href="tel:+917013870575" className="btn btn-ghost btn-lg">Call +91 70138 70575</a>
+          </div>
         </div>
       </section>
 
@@ -71,8 +80,26 @@ export default function ContactPage() {
               <li><div><h3>30-minute working session</h3><p>We map your use case together and tell you honestly which practice fits (or if none does).</p></div></li>
               <li><div><h3>Free blueprint in days</h3><p>Where it fits, we build a working slice of your idea on Nipige — before any contract.</p></div></li>
             </ol>
-            <ul className="commit-list" style={{ marginTop: "1.6rem" }} role="list">
-              <li><strong>Trigital Technologies</strong><span>Hyderabad, India · <a href="mailto:hello@trigitaltech.com" style={{ color: "var(--violet)" }}>hello@trigitaltech.com</a></span></li>
+            <div className="office-grid" style={{ marginTop: "1.6rem" }}>
+              <div className="office-card">
+                <img src="/assets/flags/in.svg" alt="" width={28} height={20} />
+                <div>
+                  <strong>India HQ</strong>
+                  <span>Plot No 1/C, Sy No 83/1, Raidurgam Panmaktha, Hyderabad Knowledge City, Telangana 500081</span><br />
+                  <a href="https://www.google.com/maps/search/?api=1&query=Raidurgam%20Panmaktha%2C%20Hyderabad%20Knowledge%20City%2C%20Telangana%20500081" target="_blank" rel="noopener noreferrer">Directions →</a>
+                </div>
+              </div>
+              <div className="office-card">
+                <img src="/assets/flags/us.svg" alt="" width={28} height={20} />
+                <div>
+                  <strong>US Office</strong>
+                  <span>617 Hickory Bend Trl, Georgetown, Texas 78626, USA</span><br />
+                  <a href="https://www.google.com/maps/search/?api=1&query=617%20Hickory%20Bend%20Trl%2C%20Georgetown%2C%20Texas%2078626" target="_blank" rel="noopener noreferrer">Directions →</a>
+                </div>
+              </div>
+            </div>
+            <ul className="commit-list" style={{ marginTop: "1rem" }} role="list">
+              <li><strong>Email &amp; phone</strong><span><a href="mailto:info@trigitaltech.com" style={{ color: "var(--violet)" }}>info@trigitaltech.com</a> · <a href="tel:+917013870575" style={{ color: "var(--violet)" }}>+91 70138 70575</a></span></li>
             </ul>
           </div>
           <ContactForm />

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20" role="img" aria-labelledby="title">
+  <title>India flag</title>
+  <path fill="#ff9933" d="M0 0h30v6.667H0z"/>
+  <path fill="#fff" d="M0 6.667h30v6.666H0z"/>
+  <path fill="#138808" d="M0 13.333h30V20H0z"/>
+  <circle cx="15" cy="10" r="2.45" fill="none" stroke="#000080" stroke-width=".45"/>
+  <g stroke="#000080" stroke-width=".22">
+    <path d="M15 7.55v4.9M12.55 10h4.9M13.27 8.27l3.46 3.46M16.73 8.27l-3.46 3.46"/>
+    <path d="m14.06 7.74 1.88 4.52M12.74 9.06l4.52 1.88M15.94 7.74l-1.88 4.52M17.26 9.06l-4.52 1.88"/>
+  </g>
+</svg>

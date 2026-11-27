@@ -1,73 +1,143 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "../components/JsonLd";
+import ArchitectTrigger from "../components/ArchitectTrigger";
+import { CASE_STUDIES, CLIENTS } from "../lib/customers";
 
 export const metadata: Metadata = {
-  title: "Trigital: Build Without Limits, Launch Without Code",
+  title: "Trigital Agentic Solutions: AI Agents That Automate Workflows End-to-End",
   description:
-    "AI agents, business apps on the Nipige Platform, data migration & BI and custom software for enterprises. Build Without Limits. Launch Without Code.",
+    "Trigital builds autonomous AI agents that read, decide and act across Salesforce, SAP, HubSpot, Slack and your stack — plus the Nipige Platform for no-code business apps. Since 2013.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Trigital: Build Without Limits, Launch Without Code",
-    description: "Launch enterprise products faster — with AI agents and workflows your teams fully control.",
+    title: "Trigital Agentic Solutions: AI Agents That Automate Workflows End-to-End",
+    description: "Autonomous AI agents that reason, decide and execute across your systems — governed, measurable and live in weeks.",
     url: "/",
   },
 };
 
-const barStyle = (w: string) => ({ "--w": w }) as React.CSSProperties;
-
 export default function HomePage() {
   return (
     <>
-      <JsonLd path="/" name="Trigital: Build Without Limits, Launch Without Code" description="AI agents, business apps on the Nipige Platform, data migration & BI and custom software for enterprises." />
+      <JsonLd path="/" name="Trigital Agentic Solutions" description="Autonomous AI agents that automate enterprise workflows end-to-end, plus the Nipige Platform for business apps." />
+
       {/* HERO */}
       <section className="hero" aria-labelledby="hero-heading">
         <div className="hero-glow" aria-hidden="true"></div>
         <div className="container hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow reveal"><span className="dot"></span>AI Agentic Services &amp; Enterprise Platforms</p>
-            <h1 id="hero-heading" className="reveal">Build Without Limits.<br /><span className="grad-text">Launch Without Code.</span></h1>
-            <p className="lead reveal">Trigital pairs AI agents with the <strong>Nipige Platform</strong> to launch commerce, operations and any business front in weeks — with workflows, data and intelligence your teams fully control.</p>
+            <p className="eyebrow reveal"><span className="dot"></span>Trigital Agentic Solutions · Since 2013</p>
+            <h1 id="hero-heading" className="reveal">Your busywork,<br /><span className="grad-text">run by AI agents.</span></h1>
+            <p className="lead reveal">Trigital builds autonomous agents that <strong>read, decide and act</strong> across Salesforce, SAP, HubSpot, Slack and the rest of your stack — taking repetitive workflows off your team end-to-end, with guardrails your compliance team will sign off.</p>
             <div className="hero-actions reveal">
-              <Link href="/contact" className="btn btn-primary btn-lg">Book a Demo</Link>
-              <Link href="/services" className="btn btn-ghost btn-lg">Explore Services</Link>
+              <ArchitectTrigger>Map my automation — 2 min</ArchitectTrigger>
+              <Link href="/contact" className="btn btn-ghost btn-lg">Book a Demo</Link>
             </div>
-            <ul className="hero-proof reveal" aria-label="Key outcomes">
-              <li><strong data-count="70" data-suffix="%">70%</strong><span>Faster launch</span></li>
-              <li><strong data-count="90" data-suffix="%">90%</strong><span>Cost reduction</span></li>
-              <li><strong data-count="500" data-suffix="+">500+</strong><span>Enterprises served</span></li>
+            <ul className="hero-proof reveal" aria-label="Key facts">
+              <li><strong data-count="13" data-suffix="+">13+</strong><span>Years delivering</span></li>
+              <li><strong data-count="500" data-suffix="+">500+</strong><span>Enterprise clients</span></li>
+              <li><strong data-count="7" data-suffix="+">7+</strong><span>Countries served</span></li>
             </ul>
           </div>
           <div className="hero-visual reveal" aria-hidden="true">
             <div className="hero-card hero-card-main">
               <div className="hc-head">
                 <img src="/assets/logo-symbol.svg" alt="" width={28} height={28} />
-                <span>Nipige Launch Console</span>
+                <span>AP Reconciliation Agent</span>
                 <em className="hc-badge">Live</em>
               </div>
-              <div className="hc-row"><span>Commerce storefront</span><i className="bar"><b style={barStyle("92%")}></b></i></div>
-              <div className="hc-row"><span>Order-fulfilment agent</span><i className="bar"><b style={barStyle("76%")}></b></i></div>
-              <div className="hc-row"><span>BI dashboard sync</span><i className="bar"><b style={barStyle("64%")}></b></i></div>
-              <div className="hc-foot"><span className="ok">✓ Agent-assisted build</span><span>Deploys in 14 days</span></div>
+              <ul className="hc-log">
+                <li><b className="k-read">Read</b><span>47 invoices from the AP inbox — PDFs, scans, emails</span></li>
+                <li><b className="k-think">Reason</b><span>PO-8812 price variance 2.1% → within policy, approve</span></li>
+                <li><b className="k-act">Act</b><span>44 invoices posted to SAP with match evidence</span></li>
+                <li><b className="k-ask">Escalate</b><span>3 exceptions sent to Finance in Slack, with context</span></li>
+              </ul>
+              <div className="hc-foot"><span className="ok">✓ Every action logged</span><span>Human approval on payments</span></div>
             </div>
             <div className="hero-card hero-card-float a">
-              <strong>AI Agent Active</strong><span>Handling 1,200 tasks/day</span>
+              <strong>126 hrs freed</strong><span>this week, across 3 agents</span>
             </div>
             <div className="hero-card hero-card-float b">
-              <strong>Build Ready</strong><span>Zero code required</span>
+              <strong>Cross-platform</strong><span>Outlook → SAP → Slack</span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* TRUST BAND */}
-      <section className="trust-band" aria-label="Trusted across sectors">
-        <div className="container trust-inner">
-          <p>Trusted by product, IT &amp; operations leaders across</p>
-          <ul>
-            <li>Banking &amp; Financial Services</li><li>Healthcare</li><li>Retail &amp; D2C</li>
-            <li>Manufacturing</li><li>Logistics</li><li>Public Sector</li>
+      {/* CLIENT LOGOS */}
+      <section className="logo-band" aria-label="Clients">
+        <div className="container">
+          <p>Trusted by enterprises across India, Africa &amp; the Americas</p>
+          <ul className="logo-row">
+            {CLIENTS.filter((c) => c.logo).map((c) => (
+              <li key={c.company}><img src={c.logo} alt={c.company} loading="lazy" width={110} height={34} /></li>
+            ))}
           </ul>
+        </div>
+      </section>
+
+      {/* TRADITIONAL VS AGENTIC */}
+      <section className="section" aria-labelledby="compare-heading">
+        <div className="container">
+          <div className="section-head reveal">
+            <p className="eyebrow"><span className="dot"></span>Why Agentic</p>
+            <h2 id="compare-heading">Rules automate steps. <span className="grad-text">Agents automate outcomes.</span></h2>
+            <p className="section-sub">Most automation stalls on the messy 30% — odd formats, exceptions, judgement calls. That&apos;s exactly the work Trigital agents are built for.</p>
+          </div>
+          <div className="compare-grid">
+            <article className="compare-card old reveal">
+              <span className="compare-kicker">Traditional automation · RPA, scripts, rule engines</span>
+              <h3>Follows a rigid script</h3>
+              <ul>
+                <li><strong>Breaks on change</strong> — a new invoice layout or field order stops the bot.</li>
+                <li><strong>Can&apos;t handle exceptions</strong> — anything off the happy path lands back on a person.</li>
+                <li><strong>Structured input only</strong> — emails, PDFs and chats need manual re-keying first.</li>
+                <li><strong>One system at a time</strong> — handoffs between CRM, ERP and chat stay manual.</li>
+              </ul>
+            </article>
+            <article className="compare-card new reveal">
+              <span className="compare-kicker">Trigital Agentic AI</span>
+              <h3>Reasons toward a goal</h3>
+              <ul>
+                <li><strong>Autonomous reasoning</strong> — understands each case the way an analyst would.</li>
+                <li><strong>Decision-making within policy</strong> — approves, rejects or escalates, and explains why.</li>
+                <li><strong>Reads anything</strong> — emails, scans, chats and free-text notes, in any format.</li>
+                <li><strong>Cross-platform execution</strong> — acts in Salesforce, SAP, HubSpot, Slack and more in one flow.</li>
+              </ul>
+            </article>
+          </div>
+          <div className="compare-foot reveal">
+            <ArchitectTrigger>Find my first agent</ArchitectTrigger>
+            <Link href="/ai-agents" className="btn btn-outline btn-lg">How our agents work</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* AGENT LOOP */}
+      <section className="section section-dark" aria-labelledby="loop-heading">
+        <div className="container">
+          <div className="section-head reveal">
+            <p className="eyebrow"><span className="dot"></span>The Trigital Agent Loop</p>
+            <h2 id="loop-heading">Every workflow, <span className="grad-text-warm">three autonomous steps</span></h2>
+            <p className="section-sub">Whether it&apos;s invoices, leads, tickets or orders, each agent we ship runs the same governed loop — so you can trust it on day one and scale it on day ninety.</p>
+          </div>
+          <div className="loop-grid">
+            <article className="loop-step reveal">
+              <h3>Observe &amp; understand</h3>
+              <p>The agent watches where work arrives — inboxes, portals, CRM queues, chat — and turns each item into structured, verified data.</p>
+              <em>Email · PDF · Chat · API</em>
+            </article>
+            <article className="loop-step reveal">
+              <h3>Reason &amp; decide</h3>
+              <p>It applies your policies, history and data to choose the right action — and knows when a human should make the call instead.</p>
+              <em>Policies · Context · Guardrails</em>
+            </article>
+            <article className="loop-step reveal">
+              <h3>Execute &amp; escalate</h3>
+              <p>It completes the work across your systems, notifies owners, and routes exceptions with full context. Every action is logged.</p>
+              <em>Salesforce · SAP · HubSpot · Slack</em>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -76,36 +146,36 @@ export default function HomePage() {
         <div className="container">
           <div className="section-head reveal">
             <p className="eyebrow"><span className="dot"></span>What We Do</p>
-            <h2 id="what-heading">Four practices. <span className="grad-text">One accountable partner.</span></h2>
-            <p className="section-sub">Every engagement is service-led: senior consultants own the outcome, AI agents accelerate the delivery, and Nipige keeps your teams in control after launch.</p>
+            <h2 id="what-heading">Agents, platform, data. <span className="grad-text">One accountable partner.</span></h2>
+            <p className="section-sub">Senior consultants own the outcome, AI agents do the repetitive work, and the Nipige Platform keeps your teams in control after launch.</p>
           </div>
           <div className="model-grid">
             <article className="model-card reveal featured">
+              <span className="model-tag">Agentic AI</span>
+              <h3>Autonomous Workflow Agents</h3>
+              <p>Agents that quote, reconcile, triage, chase and report inside your real systems — governed, observable and measured like employees.</p>
+              <ul>
+                <li>Finance, sales, support &amp; ops agents</li>
+                <li>RAG on your enterprise knowledge</li>
+                <li>Human-in-the-loop approval gates</li>
+              </ul>
+              <Link href="/ai-agents" className="btn btn-primary">Explore Agentic AI</Link>
+            </article>
+            <article className="model-card reveal">
               <span className="model-tag">Platform</span>
               <h3>Business Apps on Nipige</h3>
-              <p>Commerce storefronts, partner portals, field ops, approvals — any business front, composed on the Nipige Platform and live in weeks.</p>
+              <p>Commerce storefronts, partner portals, field ops, approvals — any business front, composed on Nipige and live in weeks. Agent-native by design.</p>
               <ul>
                 <li>Commerce &amp; catalogue engine</li>
                 <li>Workflow &amp; approvals studio</li>
                 <li>Enterprise governance built in</li>
               </ul>
-              <Link href="/platform" className="btn btn-primary">Explore Nipige</Link>
-            </article>
-            <article className="model-card reveal">
-              <span className="model-tag">AI</span>
-              <h3>AI &amp; Agentic Engineering</h3>
-              <p>Production AI agents that quote, reconcile, support and route work across your systems — governed, observable and measurable.</p>
-              <ul>
-                <li>Task &amp; workflow agents</li>
-                <li>RAG on your enterprise data</li>
-                <li>Human-in-the-loop controls</li>
-              </ul>
-              <Link href="/ai-agents" className="btn btn-outline">See AI services</Link>
+              <Link href="/platform" className="btn btn-outline">Explore Nipige</Link>
             </article>
             <article className="model-card reveal">
               <span className="model-tag">Data</span>
               <h3>Data Migration &amp; BI</h3>
-              <p>Move off legacy databases and spreadsheets without losing a record, then turn the clean data into decision-grade dashboards.</p>
+              <p>Agents are only as good as their data. We move you off legacy systems without losing a record, then turn it into decision-grade dashboards.</p>
               <ul>
                 <li>Zero-loss migration playbook</li>
                 <li>Warehouse &amp; pipeline build</li>
@@ -118,7 +188,7 @@ export default function HomePage() {
             <article className="cta-strip">
               <div>
                 <h2>Need something none of the boxes fit?</h2>
-                <p>Custom development, engineered with the same transparency — see exactly how we work before you commit.</p>
+                <p>Custom development, cloud and integration services — engineered with the same transparency.</p>
               </div>
               <Link href="/custom-development" className="btn btn-primary btn-lg">Our Custom Dev Approach</Link>
             </article>
@@ -126,70 +196,62 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* NIPIGE HIGHLIGHT */}
-      <section className="section section-dark" aria-labelledby="nipige-heading">
-        <div className="container two-col">
-          <div className="reveal">
-            <p className="eyebrow"><span className="dot"></span>The Nipige Platform</p>
-            <h2 id="nipige-heading">Any business front. <span className="grad-text-warm">One platform underneath.</span></h2>
-            <p className="section-sub">Nipige is Trigital&apos;s business-app platform: commerce, catalogues, orders, customers, workflows and analytics as composable building blocks. Your teams assemble; AI agents operate; IT governs.</p>
-            <ul className="check-list">
-              <li><strong>Commerce-complete</strong>Storefronts, pricing, inventory, payments and fulfilment out of the box.</li>
-              <li><strong>Beyond commerce</strong>The same blocks power CRM fronts, vendor portals, service desks and field apps.</li>
-              <li><strong>Agent-native</strong>Every Nipige workflow can be operated, monitored and optimised by AI agents.</li>
-            </ul>
-            <div className="hero-actions">
-              <Link href="/platform" className="btn btn-primary">Tour the platform</Link>
-            </div>
+      {/* INTEGRATIONS */}
+      <section className="section section-tint" aria-labelledby="stack-heading">
+        <div className="container">
+          <div className="section-head reveal">
+            <p className="eyebrow"><span className="dot"></span>Works With Your Stack</p>
+            <h2 id="stack-heading">No rip-and-replace. <span className="grad-text">Agents plug into what you run.</span></h2>
           </div>
-          <div className="reveal">
-            <div className="tag-row" aria-label="What teams launch on Nipige">
-              <span>B2C Storefronts</span><span>B2B Order Portals</span><span>Marketplace Ops</span>
-              <span>Vendor Onboarding</span><span>Field Service Apps</span><span>Loyalty &amp; Offers</span>
-              <span>Approvals &amp; Compliance</span><span>Customer 360</span><span>Billing Workflows</span>
-              <span>Returns &amp; Support</span><span>Inventory Control</span><span>Analytics Dashboards</span>
-            </div>
+          <div className="stack-row reveal">
+            <span>Salesforce</span><span>HubSpot</span><span>SAP</span><span>Oracle</span><span>Dynamics 365</span><span>NetSuite</span>
+            <span>Zoho</span><span>Tally</span><span>Slack</span><span>Microsoft Teams</span><span>WhatsApp</span><span>Outlook &amp; Gmail</span>
+            <span>Zendesk</span><span>ServiceNow</span><span>Jira</span><span>Shopify</span><span>Excel &amp; Sheets</span><span>Nipige</span>
+          </div>
+          <div className="partner-row reveal" aria-label="Cloud partners">
+            <div><img src="/assets/partners/aws.svg" alt="" width={40} height={26} loading="lazy" />AWS</div>
+            <div><img src="/assets/partners/azure.svg" alt="" width={26} height={26} loading="lazy" />Microsoft Azure</div>
+            <div><img src="/assets/partners/google-cloud.svg" alt="" width={30} height={26} loading="lazy" />Google Cloud</div>
           </div>
         </div>
       </section>
 
       {/* APPROACH TEASER */}
-      <section className="section section-tint" aria-labelledby="approach-heading">
+      <section className="section" aria-labelledby="approach-heading">
         <div className="container">
           <div className="section-head reveal">
             <p className="eyebrow"><span className="dot"></span>Why Teams Check Our Work</p>
-            <h2 id="approach-heading">We show, <span className="grad-text">before you sign.</span></h2>
-            <p className="section-sub">No slideware. Every Trigital engagement starts with a working proof on your use case — so the first thing you evaluate is our output, not our promises.</p>
+            <h2 id="approach-heading">We show ROI <span className="grad-text">before you sign.</span></h2>
+            <p className="section-sub">No slideware. Every engagement starts with a working agent on a slice of your data, running in shadow mode next to your team.</p>
           </div>
           <ol className="approach-list reveal">
-            <li><div><h3>Working blueprint in days</h3><p>Bring us a workflow, storefront or report. We return a clickable, running version on Nipige — free — before any contract.</p></div></li>
-            <li><div><h3>Weekly demos, not monthly decks</h3><p>Every Friday you see software running in a shared environment. Progress is something you click, not something you&apos;re told.</p></div></li>
-            <li><div><h3>Your environment, your access</h3><p>Repos, dashboards and staging are yours from day one. If we disappeared tomorrow, you&apos;d lose nothing.</p></div></li>
-            <li><div><h3>Outcome-scoped contracts</h3><p>We commit to shipped capabilities with acceptance criteria — not to hours on a timesheet.</p></div></li>
+            <li><div><h3>Free AI opportunity assessment</h3><p>We score your workflows for agent-fit (volume × judgement × data readiness) and pick the one with provable ROI.</p></div></li>
+            <li><div><h3>Working agent in shadow mode</h3><p>Within weeks, the agent runs on your real data alongside your team. You compare its output to reality before trusting it.</p></div></li>
+            <li><div><h3>Graduate on evidence</h3><p>Accuracy, cost-per-task and escalation rates reviewed together. Autonomy is earned — shadow → suggest → autonomous.</p></div></li>
+            <li><div><h3>Outcome-scoped contracts</h3><p>We commit to shipped capabilities with acceptance criteria — not hours on a timesheet. Your environment, your access, from day one.</p></div></li>
           </ol>
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
+      {/* CASE STUDIES */}
       <section className="section section-dark" aria-labelledby="results-heading">
         <div className="container">
           <div className="section-head reveal">
             <p className="eyebrow"><span className="dot"></span>Client Outcomes</p>
             <h2 id="results-heading">Leaders measure us <span className="grad-text-warm">by what shipped</span></h2>
           </div>
-          <div className="quote-grid">
-            <figure className="quote-card reveal">
-              <blockquote>“We replaced a nine-month build estimate with a six-week Nipige launch. Our ops team now changes workflows themselves.”</blockquote>
-              <figcaption><strong>Chief Digital Officer</strong><span>BFSI enterprise</span></figcaption>
-            </figure>
-            <figure className="quote-card reveal">
-              <blockquote>“Their agents reconcile four systems overnight. Processing time dropped from days to under an hour, with full audit trails.”</blockquote>
-              <figcaption><strong>VP, Operations</strong><span>Logistics group</span></figcaption>
-            </figure>
-            <figure className="quote-card reveal">
-              <blockquote>“The free blueprint sold us. We evaluated running software in week one — no other vendor offered that.”</blockquote>
-              <figcaption><strong>Head of IT</strong><span>Healthcare provider</span></figcaption>
-            </figure>
+          <div className="case-grid">
+            {CASE_STUDIES.map((c) => (
+              <article key={c.company} className="case-card reveal">
+                <span className="case-meta"><img src={`/assets/flags/${c.flag}.svg`} alt="" width={20} height={14} loading="lazy" />{c.company} · {c.industry}</span>
+                <h3>{c.title}</h3>
+                <p>{c.body}</p>
+                <div className="case-kpis">{c.kpis.map((k) => <span key={k}>{k}</span>)}</div>
+              </article>
+            ))}
+          </div>
+          <div className="hero-actions center reveal">
+            <Link href="/customers" className="btn btn-ghost-dark btn-lg">See all customers</Link>
           </div>
         </div>
       </section>
@@ -199,11 +261,11 @@ export default function HomePage() {
         <div className="cta-glow" aria-hidden="true"></div>
         <div className="container cta-inner">
           <img src="/assets/logo-symbol.svg" alt="" width={56} height={56} className="reveal" />
-          <h2 id="cta-heading" className="reveal">Ready to launch <span className="grad-text-warm">without limits?</span></h2>
-          <p className="reveal">Tell us what you&apos;re trying to ship. We&apos;ll show you a working blueprint of it — free, within days.</p>
+          <h2 id="cta-heading" className="reveal">Which workflow should <span className="grad-text-warm">your first agent run?</span></h2>
+          <p className="reveal">Tell our Solutions Architect about your stack and your most repetitive task. You&apos;ll get a 3-step agent workflow and an ROI estimate in about two minutes.</p>
           <div className="hero-actions center reveal">
-            <Link href="/contact" className="btn btn-primary btn-lg">Book a Demo</Link>
-            <Link href="/contact" className="btn btn-ghost-dark btn-lg">Talk to Sales</Link>
+            <ArchitectTrigger>Talk to the Solutions Architect</ArchitectTrigger>
+            <Link href="/contact" className="btn btn-ghost-dark btn-lg">Book a Demo</Link>
           </div>
         </div>
       </section>

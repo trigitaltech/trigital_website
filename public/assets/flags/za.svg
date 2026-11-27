@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20" role="img" aria-labelledby="title">
+  <title>South Africa flag</title>
+  <path fill="#de3831" d="M0 0h30v10H0z"/>
+  <path fill="#002395" d="M0 10h30v10H0z"/>
+  <path fill="#fff" d="M0 0 13.7 8H30v4H13.7L0 20z"/>
+  <path fill="#ffb612" d="M0 1.4 11.1 8H30v4H11.1L0 18.6z"/>
+  <path fill="#007a4d" d="M0 3.2 8.15 8H30v4H8.15L0 16.8z"/>
+  <path fill="#fff" d="M0 0 11.75 10 0 20z"/>
+  <path fill="#ffb612" d="M0 1.9 9.55 10 0 18.1z"/>
+  <path fill="#000" d="M0 3.7 7.35 10 0 16.3z"/>
+</svg>

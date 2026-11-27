@@ -7,7 +7,7 @@ export default function ContactForm() {
     const d = new FormData(e.currentTarget);
     const subject = `${d.get("topic")} — ${d.get("company") || d.get("name")}`;
     const body = `Name: ${d.get("name")}\nEmail: ${d.get("email")}\nCompany: ${d.get("company") || "-"}\nInterest: ${d.get("topic")}\n\n${d.get("message")}`;
-    window.location.href = `mailto:hello@trigitaltech.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:info@trigitaltech.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
   return (
@@ -23,9 +23,10 @@ export default function ContactForm() {
       </label>
       <label>I&apos;m interested in
         <select name="topic">
+          <option>Custom architecture demo (agentic AI)</option>
           <option>Booking a platform demo</option>
           <option>Business apps on Nipige</option>
-          <option>AI &amp; agentic engineering</option>
+          <option>AI agents for a specific workflow</option>
           <option>Data migration &amp; BI</option>
           <option>Custom development</option>
           <option>Something else</option>
@@ -36,7 +37,7 @@ export default function ContactForm() {
       </label>
       <button type="submit" className="btn btn-primary btn-lg">Send Message</button>
       <p style={{ fontSize: "0.82rem", color: "var(--ink-soft)" }}>
-        Submitting opens your email client with this message addressed to hello@trigitaltech.com — nothing is stored on this site.
+        Submitting opens your email client with this message addressed to info@trigitaltech.com — nothing is stored on this site.
       </p>
     </form>
   );

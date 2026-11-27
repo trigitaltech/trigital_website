@@ -104,8 +104,8 @@ export default function ServicesPage() {
               <p>ERPs, CRMs, payment rails and data platforms connected into one governed flow.</p>
             </article>
             <article className="svc-card reveal" data-accent="orange">
-              <h3>Managed Cloud &amp; Support</h3>
-              <p>24×7 monitoring, SLA-backed support and continuous optimisation of everything we ship.</p>
+              <h3>Cloud Consultancy &amp; Managed Cloud</h3>
+              <p>Strategy, migration, infrastructure-as-code and cost optimisation on AWS, Azure and Google Cloud — plus 24×7 SLA-backed support.</p>
             </article>
             <article className="svc-card reveal" data-accent="blue">
               <h3>Team Extension</h3>
@@ -118,6 +118,18 @@ export default function ServicesPage() {
             <article className="svc-card reveal" data-accent="orange">
               <h3>Training &amp; Enablement</h3>
               <p>Admin and builder training so your teams fully control every platform we hand over.</p>
+            </article>
+            <article className="svc-card reveal" data-accent="blue">
+              <h3>AI/ML Consulting</h3>
+              <p>Predictive analytics, NLP, computer vision and recommendation engines — trained, deployed and monitored in production.</p>
+            </article>
+            <article className="svc-card reveal" data-accent="violet">
+              <h3>Web &amp; Mobile App Development</h3>
+              <p>iOS, Android, PWAs and web apps with UI/UX design, API development and QA — like Telkom&apos;s app across 38 countries.</p>
+            </article>
+            <article className="svc-card reveal" data-accent="orange">
+              <h3>Blockchain Solutions</h3>
+              <p>Smart contracts, DApps and supply-chain traceability where a shared, tamper-proof ledger genuinely adds value.</p>
             </article>
           </div>
         </div>

@@ -5,11 +5,12 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const NAV_LINKS = [
+  { href: "/ai-agents", label: "Agentic AI" },
   { href: "/platform", label: "Nipige Platform" },
-  { href: "/ai-agents", label: "AI Agents" },
   { href: "/data-bi", label: "Data & BI" },
   { href: "/custom-development", label: "Custom Dev" },
   { href: "/services", label: "Services" },
+  { href: "/customers", label: "Customers" },
   { href: "/company", label: "Company" },
 ];
 

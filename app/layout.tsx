@@ -3,6 +3,7 @@ import { Inter, Outfit } from "next/font/google";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import ScrollEffects from "../components/ScrollEffects";
+import SolutionsArchitect from "../components/SolutionsArchitect";
 import { SiteJsonLd } from "../components/JsonLd";
 import "./globals.css";
 
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main-content" role="main">{children}</main>
         <Footer />
         <ScrollEffects />
+        <SolutionsArchitect />
         <SiteJsonLd />
       </body>
     </html>

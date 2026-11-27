@@ -45,3 +45,12 @@ The project is set up to export a static site. After building, deploy the genera
 
 - The site uses shared layout and section components for consistent navigation and footer content.
 - Static assets and SEO files are stored in the public directory.
+
+## Trigital Solutions Architect (AI chat agent)
+
+A site-wide chat agent (bottom-right "Map my automation") that asks about the visitor's industry, software stack and most repetitive task, explains traditional automation vs Trigital Agentic AI, proposes a 3-step autonomous agent workflow with an ROI estimate, and drafts a custom architecture demo request to info@trigitaltech.com.
+
+- `lib/architect.ts` — system prompt + in-browser conversation engine (works with zero backend).
+- `components/SolutionsArchitect.tsx` — chat UI. `components/ArchitectTrigger.tsx` — button that opens it from any page (optionally with a first message).
+- `serverless/architect-proxy/` — optional Cloudflare Worker that runs the same system prompt on Claude. Deploy it, then build with
+  `NEXT_PUBLIC_ARCHITECT_API=https://<worker>.workers.dev npm run build`. If the endpoint fails, the chat falls back to the in-browser engine.

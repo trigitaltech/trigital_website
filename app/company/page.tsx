@@ -26,7 +26,7 @@ export default function CompanyPage() {
         <div className="container page-hero-inner">
           <p className="breadcrumbs reveal"><Link href="/">Home</Link><span>/</span>Company</p>
           <p className="eyebrow reveal"><span className="dot"></span>Company</p>
-          <h1 id="ph-heading" className="reveal">Built in Hyderabad.<br /><span className="grad-text">Measured by what ships.</span></h1>
+          <h1 id="ph-heading" className="reveal">Since 2013, built in Hyderabad.<br /><span className="grad-text">Measured by what ships.</span></h1>
           <p className="lead reveal">Trigital Technologies exists to close the gap between enterprise ambition and enterprise delivery. We believe the fastest teams aren&apos;t the ones with the most engineers — they&apos;re the ones whose workflows they fully control.</p>
         </div>
       </section>
@@ -37,16 +37,16 @@ export default function CompanyPage() {
           <div className="reveal">
             <p className="eyebrow"><span className="dot"></span>Our Story</p>
             <h2 id="story-heading">Why we built a platform <span className="grad-text">inside a services firm</span></h2>
-            <p className="section-sub">We started as consultants watching the same tragedy repeat: good enterprise ideas dying in eighteen-month build queues. Custom builds were too slow; off-the-shelf tools too rigid; and every &quot;low-code&quot; platform we tried collapsed the moment security asked hard questions.</p>
+            <p className="section-sub">Trigital Technologies was founded in 2013. We started as consultants watching the same tragedy repeat: good enterprise ideas dying in eighteen-month build queues. Custom builds were too slow; off-the-shelf tools too rigid; and every &quot;low-code&quot; platform we tried collapsed the moment security asked hard questions.</p>
             <p className="section-sub">So we built Nipige — a business-app platform with enterprise governance as the foundation, not the roadmap item. Then AI changed what &quot;fast&quot; means, and we rebuilt our delivery model around agents: machines do the mechanical work, senior people do the judgement work.</p>
             <p className="section-sub">Today that combination — senior consulting, the Nipige Platform, and production AI agents — is how 500+ enterprises launch in weeks what used to take quarters.</p>
           </div>
           <div className="reveal">
             <div className="stat-band" style={{ gridTemplateColumns: "1fr 1fr" }}>
-              <div><strong data-count="500" data-suffix="+">500+</strong><span>Enterprises served</span></div>
-              <div><strong data-count="70" data-suffix="%">70%</strong><span>Faster launches</span></div>
-              <div><strong data-count="90" data-suffix="%">90%</strong><span>Cost reduction</span></div>
-              <div><strong data-count="14" data-suffix=" days">14 days</strong><span>Median first go-live</span></div>
+              <div><strong data-count="13" data-suffix="+">13+</strong><span>Years of delivery</span></div>
+              <div><strong data-count="500" data-suffix="+">500+</strong><span>Enterprise clients</span></div>
+              <div><strong data-count="1500" data-suffix="+">1500+</strong><span>Projects delivered</span></div>
+              <div><strong data-count="7" data-suffix="+">7+</strong><span>Countries served</span></div>
             </div>
           </div>
         </div>
@@ -104,6 +104,7 @@ export default function CompanyPage() {
           <article className="cta-strip reveal">
             <div>
               <h2>Work with us — or for us.</h2>
+              <p style={{ marginTop: "0.6rem" }}>Offices in Hyderabad Knowledge City, India and Georgetown, Texas, USA.</p>
               <p>Clients: bring a problem. Builders: bring a portfolio. Both conversations start the same way.</p>
             </div>
             <Link href="/contact" className="btn btn-primary btn-lg">Get in Touch</Link>
